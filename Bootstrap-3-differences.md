@@ -18,7 +18,7 @@
 - [`e716346`](https://github.com/gambala/bootstrap-components/commit/e716346ae831d8f5e6787534260657d1e5abc0ea) Добавлены функции rh() и rh-margin()
 - [`7e1afb3`](https://github.com/gambala/bootstrap-components/commit/7e1afb3decfe7f85c57dc660fb8b141e06715d24) Добавлен миксин scrollbar
 - [`fe28337`](https://github.com/gambala/bootstrap-components/commit/fe283372f316bb338eb0162e5b002f56d00ae861) Добавлены миксины для ретиновских изображений
-- [`e95c5bd`](https://github.com/gambala/bootstrap-components/commit/e95c5bd9df8b87589af7a2d1750aae5f1a31943e) Добавлен миксин between-neighbours (TODO удалить миксин)
+- [`e95c5bd`](https://github.com/gambala/bootstrap-components/commit/e95c5bd9df8b87589af7a2d1750aae5f1a31943e) Добавлен миксин between-neighbours (TODO: удалить миксин)
 
 Прочее:
 - [`2485f05`](https://github.com/gambala/bootstrap-components/commit/2485f05cc977bd2a12978eab7b8d0b85c528e6df) Удалена поддержка mincer и compass в угоду sprockets
