@@ -2,7 +2,7 @@
 
 Стили:
 - [`5aa7b8`](https://github.com/gambala/bootstrap-components/commit/5aa7b89be02e8919e1bd3f1e4cdb79c951ccb182) Убрана тень при фокусе инпутов
-- [`a1ccd6`](https://github.com/gambala/bootstrap-components/commit/a1ccd648e2cf85138728bcefe6a4dc60c1201e32) Убрана стилизация :focus везде, кроме инпутов, в угоду единообразной outline рамке
+- [`a1ccd6`](https://github.com/gambala/bootstrap-components/commit/a1ccd648e2cf85138728bcefe6a4dc60c1201e32) Убрана стилизация :focus везде, кроме инпутов, в угоду outline рамке
 - [`a483db`](https://github.com/gambala/bootstrap-components/commit/a483db37d02c92f9a9dc39883d98f0d4b804418d) .text-center центрует .img-responsive и вводимый текст в .form-control
 - [`03d3e0`](https://github.com/gambala/bootstrap-components/commit/03d3e013bc19fed9c3e342b94afd9d251b310002) Добавлена интеграция с webfont в виде реакции на класс .wf-active
 - [`7483ad`](https://github.com/gambala/bootstrap-components/commit/7483add922cbce091e13302babf565b480acc85d) Удален bootstrap/_theme.scss
