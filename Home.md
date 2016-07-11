@@ -1,1 +1,1 @@
-Welcome to the bootstrap-components wiki!
+[Отличия от Bootstrap 3](https://github.com/gambala/bootstrap-components/wiki/Bootstrap-3-differences)
