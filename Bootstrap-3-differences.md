@@ -8,8 +8,8 @@
 - [`03d3e01`](https://github.com/gambala/bootstrap-components/commit/03d3e013bc19fed9c3e342b94afd9d251b310002) Добавлена интеграция с webfont в виде реакции на класс .wf-active
 
 Классы:
-- [`b69992d`](https://github.com/gambala/bootstrap-components/commit/b69992d476e1569c46f8e1c54aafa847c4b82d4c) Удален .btn-toolbar класс
-- [`567d383`](https://github.com/gambala/bootstrap-components/commit/567d3838e6e559d39dd9b381be1bd265ec7a4ce1) Удален .page-header класс
+- [`b69992d`](https://github.com/gambala/bootstrap-components/commit/b69992d476e1569c46f8e1c54aafa847c4b82d4c) Удален класс .btn-toolbar
+- [`567d383`](https://github.com/gambala/bootstrap-components/commit/567d3838e6e559d39dd9b381be1bd265ec7a4ce1) Удален класс .page-header
 - [`a483db3`](https://github.com/gambala/bootstrap-components/commit/a483db37d02c92f9a9dc39883d98f0d4b804418d) Добавлен класс .b для жирного текста
 - [`253d036`](https://github.com/gambala/bootstrap-components/commit/253d03604e68bc7c97efaa6d0c8d1040ed0140e7#diff-1a72596434e175bb4326d20d3870b16fR11) Добавлен класс .abbr-acronym, .initialism теперь deprecated
 
