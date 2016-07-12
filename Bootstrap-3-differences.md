@@ -10,8 +10,15 @@
 Классы:
 - [`b69992d`](https://github.com/gambala/bootstrap-components/commit/b69992d476e1569c46f8e1c54aafa847c4b82d4c) Удален класс .btn-toolbar
 - [`567d383`](https://github.com/gambala/bootstrap-components/commit/567d3838e6e559d39dd9b381be1bd265ec7a4ce1) Удален класс .page-header
-- [`a483db3`](https://github.com/gambala/bootstrap-components/commit/a483db37d02c92f9a9dc39883d98f0d4b804418d) Добавлен класс .b для жирного текста
-- [`253d036`](https://github.com/gambala/bootstrap-components/commit/253d03604e68bc7c97efaa6d0c8d1040ed0140e7#diff-1a72596434e175bb4326d20d3870b16fR11) Добавлен класс .abbr-acronym, .initialism теперь deprecated
+- [`69e20f9`](https://github.com/gambala/bootstrap-components/commit/69e20f9c4f08974465cde2ea3f39c9f1a7630bed) Удален класс .alert-dismissable
+- [`973bd33`](https://github.com/gambala/bootstrap-components/commit/973bd33174d4b4f9d80a56837b6b7477952059de) Удален класс .progress-striped
+- [`3be7988`](https://github.com/gambala/bootstrap-components/commit/3be79887954d471dfda05aa48b5a4a3ba296d14e) Удален класс .initialism в угоду .abbr-acronym
+- [`0bf7742`](https://github.com/gambala/bootstrap-components/commit/0bf77428e2a7135f3a1cb4bf8d572796ef7bde81) Удалены элементы blockquote - small и .small в угоду footer
+- [`371e502`](https://github.com/gambala/bootstrap-components/commit/371e50200f242b2cc8f841cd18ff60815049b03e) Удален модификатор blockquote.pull-right
+- [`24a4f3a`](https://github.com/gambala/bootstrap-components/commit/24a4f3ad5d0f3776cb87202e6006d38ef5b17b61) Удален модификатор .dropdown-menu.pull-right
+- [`77ddeea`](https://github.com/gambala/bootstrap-components/commit/77ddeeae0e7748d5f62a8ff35863af704ae8cd09) Удалены модификаторы tooltip - .top-left, .top-right, .bottom-left и .bottom-right
+- [`a483db3`](https://github.com/gambala/bootstrap-components/commit/a483db37d02c92f9a9dc39883d98f0d4b804418d) Добавлен класс .b для жирного текста - временно
+- [`253d036`](https://github.com/gambala/bootstrap-components/commit/253d03604e68bc7c97efaa6d0c8d1040ed0140e7#diff-1a72596434e175bb4326d20d3870b16fR11) Добавлен класс .abbr-acronym
 
 Функции и миксины:
 - [`db07268`](https://github.com/gambala/bootstrap-components/commit/db07268f970e23749d13952c728a8aab4f3ab3b4) Удалены префикс-миксины и их использование в угоду autoprefixer
